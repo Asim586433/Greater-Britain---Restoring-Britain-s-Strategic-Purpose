@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greater Britain - Restoring Britain's Strategic Purpose</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #0d2840 0%, #1a3d5f 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 5px solid #c8102e;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            color: #fff;
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: #c8102e;
+        }
+        
+        .tagline {
+            font-size: 18px;
+            font-weight: 300;
+            max-width: 800px;
+            margin: 20px auto;
+            color: #e0e0e0;
+        }
+        
+        /* Main Content */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 40px 0;
+            gap: 40px;
+        }
+        
+        .book-info {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .book-title {
+            font-size: 32px;
+            color: #0d2840;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+        
+        .author {
+            font-size: 18px;
+            color: #c8102e;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+        
+        .foreword {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .description {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 30px;
+        }
+        
+        .book-cover {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .cover-image {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+        }
+        
+        /* Endorsements */
+        .endorsements {
+            margin: 50px 0;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            color: #0d2840;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: #c8102e;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .endorsement-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+        }
+        
+        .endorsement-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid #0d2840;
+        }
+        
+        .quote {
+            font-style: italic;
+            color: #444;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+        
+        .endorser {
+            display: flex;
+            align-items: center;
+        }
+        
+        .endorser-name {
+            font-weight: 700;
+            color: #0d2840;
+        }
+        
+        .endorser-title {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        /* Call to Action */
+        .cta-section {
+            background-color: #0d2840;
+            color: white;
+            padding: 50px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .cta-title {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        
+        .cta-text {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: #e0e0e0;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #c8102e;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background-color: #a50e26;
+            transform: translateY(-3px);
+            box-shadow: 0 7px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: #aaa;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .publisher {
+            margin-bottom: 20px;
+        }
+        
+        .biteback-logo {
+            font-weight: 700;
+            font-size: 22px;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+        
+        .copyright {
+            font-size: 14px;
+            color: #777;
+            margin-top: 20px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+            
+            .book-cover {
+                order: -1;
+            }
+            
+            .book-title {
+                font-size: 28px;
+            }
+            
+            .endorsement-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="#" class="logo">greater<span>-</span>britain.com</a>
+            <p class="tagline">The first serious, integrated blueprint in a generation for restoring Britain’s strategic purpose in a rapidly fragmenting world</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="main-content">
+            <div class="book-info">
+                <h1 class="book-title">Greater Britain: A Grand Strategy for a New Era</h1>
+                <p class="author">DR AZEEM IBRAHIM</p>
+                <p class="foreword">Foreword by Prof. Sir Hew Strachan CYO DL FRSE FRIHistS FBA</p>
+                <p class="description">
+                    Authored by one of the UK’s most respected and award-winning scholars of strategy and statecraft, this book presents a bold vision for Britain's future in an increasingly fragmented world. It offers strategic clarity and global perspective for policymakers, business leaders, and anyone serious about Britain's role on the international stage.
+                </p>
+                <p class="description">
+                    "Greater Britain" serves as both a compelling critique of past approaches and a masterful wake-up call for Britain's policymakers and thought leaders, urging a rediscovery of national purpose and strategic direction.
+                </p>
+            </div>
+            
+            <div class="book-cover">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Book Cover - Greater Britain" class="cover-image">
+                <p style="color: #666; font-style: italic; text-align: center;">A groundbreaking work on Britain's strategic future</p>
+            </div>
+        </div>
+        
+        <div class="endorsements">
+            <h2 class="section-title">Praise for Greater Britain</h2>
+            
+            <div class="endorsement-grid">
+                <div class="endorsement-card">
+                    <p class="quote">"A powerful call for Britain’s renewal."</p>
+                    <div class="endorser">
+                        <div>
+                            <p class="endorser-name">Prof John Bew</p>
+                            <p class="endorser-title">Chief Foreign Policy Adviser to four UK Prime Ministers</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="endorsement-card">
+                    <p class="quote">"One of the world’s most prominent commentators."</p>
+                    <div class="endorser">
+                        <div>
+                            <p class="endorser-name">Lord Robertson of Port Ellen</p>
+                            <p class="endorser-title">Former NATO Secretary General</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="endorsement-card">
+                    <p class="quote">"A bold grand strategy for Britain’s future."</p>
+                    <div class="endorser">
+                        <div>
+                            <p class="endorser-name">Emma Sky OBE</p>
+                            <p class="endorser-title">Founding Director, Yale International Leadership Center</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="endorsement-card">
+                    <p class="quote">"Strategic clarity and global perspective."</p>
+                    <div class="endorser">
+                        <div>
+                            <p class="endorser-name">Rt Hon. Sir Sajid Javid</p>
+                            <p class="endorser-title">Former Chancellor of the Exchequer, United Kingdom</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="endorsement-card">
+                    <p class="quote">"A masterful and urgent wake-up call for Britain’s policymakers and thought leaders."</p>
+                    <div class="endorser">
+                        <div>
+                            <p class="endorser-name">Dr Nile Gardiner</p>
+                            <p class="endorser-title">Director, Margaret Thatcher Center for Freedom, Heritage Foundation; former aide to Lady Margaret Thatcher</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="endorsement-card">
+                    <p class="quote">"A compelling critique of British statecraft."</p>
+                    <div class="endorser">
+                        <div>
+                            <p class="endorser-name">Prof Brendan Simms</p>
+                            <p class="endorser-title">Professor of the History of International Relations, University of Cambridge</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="endorsement-card">
+                    <p class="quote">"Essential reading for policymakers, business leaders and anyone serious about Britain’s future."</p>
+                    <div class="endorser">
+                        <div>
+                            <p class="endorser-name">Rt. Hon. Sir Brandon Lewis</p>
+                            <p class="endorser-title">Former Lord Chancellor and Secretary of State for Justice, United Kingdom</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="endorsement-card">
+                    <p class="quote">"A bracing call to rediscover national purpose."</p>
+                    <div class="endorser">
+                        <div>
+                            <p class="endorser-name">Dr Alan Mendoza</p>
+                            <p class="endorser-title">Founder and Executive Director, Henry Jackson Society; Chief Foreign Policy Adviser, Reform UK</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Get Your Copy Today</h2>
+            <p class="cta-text">Join the conversation about Britain's strategic future. This essential blueprint for renewal is available now from all major booksellers.</p>
+            <a href="#" class="cta-button">Order Now</a>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <div class="publisher">
+                <p class="biteback-logo">BITEBACK PUBLISHING</p>
+                <p>Published by Biteback Publishing</p>
+            </div>
+            <p class="copyright">© 2023 greater-britain.com. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple interactivity for endorsement cards
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.endorsement-card');
+            
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                    this.style.boxShadow = '0 10px 20px rgba(0, 0, 0, 0.1)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.05)';
+                });
+            });
+            
+            // CTA button animation
+            const ctaButton = document.querySelector('.cta-button');
+            ctaButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Thank you for your interest in "Greater Britain"! You would now be redirected to the order page.');
+            });
+        });
+    </script>
+</body>
+</html>
